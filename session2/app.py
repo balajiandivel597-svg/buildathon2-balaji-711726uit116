@@ -32,6 +32,17 @@ def hello(name):
     <textarea name="message" placeholder="Write something nice…" required></textarea>
     <button type="submit">Sign the guestbook</button>
   </form>
+  from flask import Flask, render_template, request, redirect
+
+
+@app.route("/sign", methods=["POST"])
+def sign():
+    name = request.form.get("name", "").strip()
+    message = request.form.get("message", "").strip()
+    if name and message:
+        messages.append({"name": name, "message": message})
+    return redirect("/")
+
 
 
 
