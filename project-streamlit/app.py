@@ -12,7 +12,7 @@ import streamlit as st
 
 # ---------- 1. Page setup ----------
 # TODO: your app's name and an emoji
-st.set_page_config(page_title="My Project", page_icon="🚀")
+st.set_page_config(page_title="My Project", page_icon="")
 
 
 # ---------- 2. Memory (session_state) ----------
